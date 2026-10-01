@@ -1,141 +1,141 @@
 {
   "01": {
     "nome": "Piemonte",
-    "anno_ultimo": "2026-07-31",
-    "imprese_attive": 374430,
-    "quota_percentuale_nazionale": 7.45,
+    "anno_ultimo": "2026-08-31",
+    "imprese_attive": 373856,
+    "quota_percentuale_nazionale": 7.44,
     "rank_imprese": 7
   },
   "02": {
     "nome": "Valle d'Aosta",
-    "anno_ultimo": "2026-07-31",
-    "imprese_attive": 10869,
+    "anno_ultimo": "2026-08-31",
+    "imprese_attive": 10891,
     "quota_percentuale_nazionale": 0.22,
     "rank_imprese": 20
   },
   "03": {
     "nome": "Lombardia",
-    "anno_ultimo": "2026-07-31",
-    "imprese_attive": 816453,
+    "anno_ultimo": "2026-08-31",
+    "imprese_attive": 816336,
     "quota_percentuale_nazionale": 16.25,
     "rank_imprese": 1
   },
   "04": {
     "nome": "Trentino-Alto Adige",
-    "anno_ultimo": "2026-07-31",
-    "imprese_attive": 106419,
+    "anno_ultimo": "2026-08-31",
+    "imprese_attive": 106483,
     "quota_percentuale_nazionale": 2.12,
     "rank_imprese": 15
   },
   "05": {
     "nome": "Veneto",
-    "anno_ultimo": "2026-07-31",
-    "imprese_attive": 415419,
+    "anno_ultimo": "2026-08-31",
+    "imprese_attive": 415404,
     "quota_percentuale_nazionale": 8.27,
     "rank_imprese": 4
   },
   "06": {
     "nome": "Friuli-Venezia Giulia",
-    "anno_ultimo": "2026-07-31",
-    "imprese_attive": 86702,
+    "anno_ultimo": "2026-08-31",
+    "imprese_attive": 86782,
     "quota_percentuale_nazionale": 1.73,
     "rank_imprese": 16
   },
   "07": {
     "nome": "Liguria",
-    "anno_ultimo": "2026-07-31",
-    "imprese_attive": 132116,
+    "anno_ultimo": "2026-08-31",
+    "imprese_attive": 132172,
     "quota_percentuale_nazionale": 2.63,
     "rank_imprese": 12
   },
   "08": {
     "nome": "Emilia-Romagna",
-    "anno_ultimo": "2026-07-31",
-    "imprese_attive": 383820,
-    "quota_percentuale_nazionale": 7.64,
+    "anno_ultimo": "2026-08-31",
+    "imprese_attive": 382822,
+    "quota_percentuale_nazionale": 7.62,
     "rank_imprese": 5
   },
   "09": {
     "nome": "Toscana",
-    "anno_ultimo": "2026-07-31",
-    "imprese_attive": 339528,
+    "anno_ultimo": "2026-08-31",
+    "imprese_attive": 339494,
     "quota_percentuale_nazionale": 6.76,
     "rank_imprese": 8
   },
   "10": {
     "nome": "Umbria",
-    "anno_ultimo": "2026-07-31",
-    "imprese_attive": 76849,
+    "anno_ultimo": "2026-08-31",
+    "imprese_attive": 76915,
     "quota_percentuale_nazionale": 1.53,
     "rank_imprese": 17
   },
   "11": {
     "nome": "Marche",
-    "anno_ultimo": "2026-07-31",
-    "imprese_attive": 131054,
+    "anno_ultimo": "2026-08-31",
+    "imprese_attive": 131082,
     "quota_percentuale_nazionale": 2.61,
     "rank_imprese": 13
   },
   "12": {
     "nome": "Lazio",
-    "anno_ultimo": "2026-07-31",
-    "imprese_attive": 468775,
-    "quota_percentuale_nazionale": 9.33,
+    "anno_ultimo": "2026-08-31",
+    "imprese_attive": 469069,
+    "quota_percentuale_nazionale": 9.34,
     "rank_imprese": 3
   },
   "13": {
     "nome": "Abruzzo",
-    "anno_ultimo": "2026-07-31",
-    "imprese_attive": 121562,
+    "anno_ultimo": "2026-08-31",
+    "imprese_attive": 121586,
     "quota_percentuale_nazionale": 2.42,
     "rank_imprese": 14
   },
   "14": {
     "nome": "Molise",
-    "anno_ultimo": "2026-07-31",
-    "imprese_attive": 29013,
+    "anno_ultimo": "2026-08-31",
+    "imprese_attive": 28999,
     "quota_percentuale_nazionale": 0.58,
     "rank_imprese": 19
   },
   "15": {
     "nome": "Campania",
-    "anno_ultimo": "2026-07-31",
-    "imprese_attive": 476973,
-    "quota_percentuale_nazionale": 9.5,
+    "anno_ultimo": "2026-08-31",
+    "imprese_attive": 476859,
+    "quota_percentuale_nazionale": 9.49,
     "rank_imprese": 2
   },
   "16": {
     "nome": "Puglia",
-    "anno_ultimo": "2026-07-31",
-    "imprese_attive": 326872,
+    "anno_ultimo": "2026-08-31",
+    "imprese_attive": 327071,
     "quota_percentuale_nazionale": 6.51,
     "rank_imprese": 9
   },
   "17": {
     "nome": "Basilicata",
-    "anno_ultimo": "2026-07-31",
-    "imprese_attive": 51173,
+    "anno_ultimo": "2026-08-31",
+    "imprese_attive": 51191,
     "quota_percentuale_nazionale": 1.02,
     "rank_imprese": 18
   },
   "18": {
     "nome": "Calabria",
-    "anno_ultimo": "2026-07-31",
-    "imprese_attive": 156433,
-    "quota_percentuale_nazionale": 3.11,
+    "anno_ultimo": "2026-08-31",
+    "imprese_attive": 156456,
+    "quota_percentuale_nazionale": 3.12,
     "rank_imprese": 10
   },
   "19": {
     "nome": "Sicilia",
-    "anno_ultimo": "2026-07-31",
-    "imprese_attive": 375183,
-    "quota_percentuale_nazionale": 7.47,
+    "anno_ultimo": "2026-08-31",
+    "imprese_attive": 375638,
+    "quota_percentuale_nazionale": 7.48,
     "rank_imprese": 6
   },
   "20": {
     "nome": "Sardegna",
-    "anno_ultimo": "2026-07-31",
-    "imprese_attive": 143297,
+    "anno_ultimo": "2026-08-31",
+    "imprese_attive": 143234,
     "quota_percentuale_nazionale": 2.85,
     "rank_imprese": 11
   }
