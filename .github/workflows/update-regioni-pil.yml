@@ -11,10 +11,13 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v3
+        uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 0
 
       - name: Setup Python
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v6
         with:
           python-version: '3.11'
 
@@ -28,6 +31,7 @@ jobs:
           from lxml import etree
           import json
           import time
+          import re
 
           # =========================
           # CONFIG REGIONI (coerente con popolazione)
@@ -77,12 +81,13 @@ jobs:
               for i in range(5):
                   try:
                       print(f"Tentativo {i+1} download PIL...")
-                      r = requests.get(url, timeout=60, headers=headers)
+                      r = requests.get(url, timeout=120, headers=headers)
                       r.raise_for_status()
                       return r.content
                   except Exception as e:
                       print("Errore:", e)
-                      time.sleep(5)
+                      if i < 4:
+                          time.sleep(30 * (i + 1))
               raise Exception("Errore persistente download ISTAT PIL")
 
           print("Download PIL regioni...")
@@ -97,6 +102,29 @@ jobs:
           # =========================
           # PARSING CON FILTRO EDITION
           # =========================
+
+          def chiave_edizione(e):
+              m = re.fullmatch(r"(\d{4})M(\d{1,2})", e)
+              return (int(m.group(1)), int(m.group(2))) if m else None
+
+          # aree presenti in ogni edizione
+          aree_per_edizione = {}
+
+          for series in root.xpath("//g:Series", namespaces=ns):
+              area = series.xpath("./g:SeriesKey/g:Value[@id='REF_AREA']/@value", namespaces=ns)
+              edition = series.xpath("./g:SeriesKey/g:Value[@id='EDITION']/@value", namespaces=ns)
+              if area and edition and chiave_edizione(edition[0]):
+                  aree_per_edizione.setdefault(edition[0], set()).add(area[0])
+
+          # edizione più recente che contiene Italia e tutte le regioni
+          richieste = set(regioni) | {"IT"}
+          complete = [e for e, aree in aree_per_edizione.items() if richieste <= aree]
+
+          if not complete:
+              raise Exception(f"Nessuna edizione completa. Trovate: {sorted(aree_per_edizione)}")
+
+          edizione = max(complete, key=chiave_edizione)
+          print("Edizione usata:", edizione)
 
           for series in root.xpath("//g:Series", namespaces=ns):
 
@@ -114,7 +142,7 @@ jobs:
                   continue
 
               # prendiamo solo edizione completa più recente
-              if edition[0] != "2025M12":
+              if edition[0] != edizione:
                   continue
 
               area = ref_area[0]
@@ -207,5 +235,10 @@ jobs:
           git config user.name "github-actions"
           git config user.email "actions@github.com"
           git add regioni-pil.json
-          git diff --quiet && git diff --staged --quiet || git commit -m "Aggiornamento automatico regioni-pil.json"
-          git push
+          if git diff --staged --quiet; then
+            echo "Nessuna modifica: non serve fare commit"
+          else
+            git commit -m "Aggiornamento automatico regioni-pil.json"
+            git pull --rebase origin main
+            git push
+          fi
