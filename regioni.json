@@ -4,7 +4,7 @@
     "slug": "piemonte",
     "superficie_km2": 25387,
     "anno": 2026,
-    "popolazione": 4255006,
+    "popolazione": 4250479,
     "rank_popolazione": 7
   },
   "02": {
@@ -12,7 +12,7 @@
     "slug": "valle-daosta",
     "superficie_km2": 3263,
     "anno": 2026,
-    "popolazione": 122554,
+    "popolazione": 122445,
     "rank_popolazione": 20
   },
   "03": {
@@ -20,7 +20,7 @@
     "slug": "lombardia",
     "superficie_km2": 23863,
     "anno": 2026,
-    "popolazione": 10065694,
+    "popolazione": 10056347,
     "rank_popolazione": 1
   },
   "04": {
@@ -28,7 +28,7 @@
     "slug": "trentino-alto-adige",
     "superficie_km2": 13607,
     "anno": 2026,
-    "popolazione": 1090818,
+    "popolazione": 1089532,
     "rank_popolazione": 16
   },
   "05": {
@@ -36,7 +36,7 @@
     "slug": "veneto",
     "superficie_km2": 18345,
     "anno": 2026,
-    "popolazione": 4857460,
+    "popolazione": 4854610,
     "rank_popolazione": 4
   },
   "06": {
@@ -44,7 +44,7 @@
     "slug": "friuli-venezia-giulia",
     "superficie_km2": 7924,
     "anno": 2026,
-    "popolazione": 1193496,
+    "popolazione": 1191983,
     "rank_popolazione": 15
   },
   "07": {
@@ -52,7 +52,7 @@
     "slug": "liguria",
     "superficie_km2": 5416,
     "anno": 2026,
-    "popolazione": 1511988,
+    "popolazione": 1510134,
     "rank_popolazione": 12
   },
   "08": {
@@ -60,7 +60,7 @@
     "slug": "emilia-romagna",
     "superficie_km2": 22453,
     "anno": 2026,
-    "popolazione": 4477009,
+    "popolazione": 4469428,
     "rank_popolazione": 6
   },
   "09": {
@@ -68,7 +68,7 @@
     "slug": "toscana",
     "superficie_km2": 22987,
     "anno": 2026,
-    "popolazione": 3659222,
+    "popolazione": 3654699,
     "rank_popolazione": 9
   },
   "10": {
@@ -76,7 +76,7 @@
     "slug": "umbria",
     "superficie_km2": 8456,
     "anno": 2026,
-    "popolazione": 850627,
+    "popolazione": 849262,
     "rank_popolazione": 17
   },
   "11": {
@@ -84,7 +84,7 @@
     "slug": "marche",
     "superficie_km2": 9366,
     "anno": 2026,
-    "popolazione": 1479832,
+    "popolazione": 1477965,
     "rank_popolazione": 13
   },
   "12": {
@@ -92,7 +92,7 @@
     "slug": "lazio",
     "superficie_km2": 17232,
     "anno": 2026,
-    "popolazione": 5709444,
+    "popolazione": 5709515,
     "rank_popolazione": 2
   },
   "13": {
@@ -100,7 +100,7 @@
     "slug": "abruzzo",
     "superficie_km2": 10831,
     "anno": 2026,
-    "popolazione": 1267222,
+    "popolazione": 1266694,
     "rank_popolazione": 14
   },
   "14": {
@@ -108,7 +108,7 @@
     "slug": "molise",
     "superficie_km2": 4460,
     "anno": 2026,
-    "popolazione": 285940,
+    "popolazione": 285498,
     "rank_popolazione": 19
   },
   "15": {
@@ -116,7 +116,7 @@
     "slug": "campania",
     "superficie_km2": 13671,
     "anno": 2026,
-    "popolazione": 5568703,
+    "popolazione": 5572113,
     "rank_popolazione": 3
   },
   "16": {
@@ -124,7 +124,7 @@
     "slug": "puglia",
     "superficie_km2": 19359,
     "anno": 2026,
-    "popolazione": 3865277,
+    "popolazione": 3864616,
     "rank_popolazione": 8
   },
   "17": {
@@ -132,7 +132,7 @@
     "slug": "basilicata",
     "superficie_km2": 9992,
     "anno": 2026,
-    "popolazione": 525281,
+    "popolazione": 525052,
     "rank_popolazione": 18
   },
   "18": {
@@ -140,7 +140,7 @@
     "slug": "calabria",
     "superficie_km2": 15080,
     "anno": 2026,
-    "popolazione": 1827571,
+    "popolazione": 1826487,
     "rank_popolazione": 10
   },
   "19": {
@@ -148,7 +148,7 @@
     "slug": "sicilia",
     "superficie_km2": 25711,
     "anno": 2026,
-    "popolazione": 4775194,
+    "popolazione": 4776617,
     "rank_popolazione": 5
   },
   "20": {
@@ -156,7 +156,7 @@
     "slug": "sardegna",
     "superficie_km2": 24100,
     "anno": 2026,
-    "popolazione": 1554490,
+    "popolazione": 1553878,
     "rank_popolazione": 11
   }
 }
